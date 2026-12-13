@@ -1,5 +1,5 @@
 # ias
-Intelligent Automation Solution designed for different kinds of vertical industry， which is powered main stream LLM plus locally deployed AI LLMs.
+Intelligent Automation Solution ATP designed for different kinds of vertical industry， which is powered main stream LLM plus locally deployed AI LLMs.
 
 Here is an example about ias is applied to Automation quailty platform with below key features.
   * Smart Agent augmented Quality platform for end to end automating test across multiple channels including  Web, Android, iOS, API & Desktop.
