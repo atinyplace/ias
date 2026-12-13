@@ -13,7 +13,7 @@ Here is an example about ias is applied to Automation quailty platform with belo
 Tech stack
 
 
-![项目图片](https://github.com/atinyplace/ias/blob/main/techstack.png
+![项目图片](https://github.com/atinyplace/ias/blob/main/atparctech_en.png
 )
 
 
